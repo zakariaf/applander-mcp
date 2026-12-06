@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "applander": {
+      "type": "http",
+      "url": "https://applander.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.applander/applander",
+  "description": "Get a mobile app store-ready from your AI assistant: privacy policy, support URL, deletion page.",
+  "version": "1.0.0",
+  "websiteUrl": "https://applander.io/mcp",
+  "icons": [
+    {
+      "src": "https://applander.io/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://applander.io/mcp"
+    }
+  ]
+}
