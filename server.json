@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.applander/applander",
-  "description": "Get a mobile app store-ready from your AI: landing page, privacy policy, support URL, deletion page.",
-  "version": "1.0.1",
+  "description": "Get a mobile app store-ready from your AI: privacy policy, support URL, deletion page, app-ads.txt.",
+  "version": "1.0.2",
   "websiteUrl": "https://applander.io/mcp",
   "icons": [
     {
