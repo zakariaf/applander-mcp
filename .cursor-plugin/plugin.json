@@ -1,0 +1,20 @@
+{
+  "name": "applander",
+  "displayName": "AppLander",
+  "version": "1.0.3",
+  "description": "Get a mobile app store-ready from Cursor: landing page, privacy policy, terms, support page, Google Play account-deletion URL and app-ads.txt, hosted on the app's own subdomain.",
+  "author": {
+    "name": "AppLander"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mobile",
+    "app-store",
+    "google-play",
+    "privacy-policy",
+    "landing-page",
+    "app-ads-txt"
+  ],
+  "logo": "assets/logo.svg"
+}
